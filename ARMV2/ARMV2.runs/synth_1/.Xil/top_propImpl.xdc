@@ -1,0 +1,5 @@
+set_property SRC_FILE_INFO {cfile:C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/constrs_1/new/xdc1.xdc rfile:../../../ARMV2.srcs/constrs_1/new/xdc1.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:3 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN R2 [get_ports reset]
+set_property src_info {type:XDC file:1 line:4 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN W5 [get_ports raw_clk]

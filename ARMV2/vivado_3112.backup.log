@@ -1,0 +1,336 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Jun 18 11:32:00 2025
+# Process ID: 3112
+# Current directory: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent21092 D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.xpr
+# Log file: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/vivado.log
+# Journal file: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.xpr
+CRITICAL WARNING: [Project 1-19] Could not find the file 'D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/new/condlogic.v'.
+CRITICAL WARNING: [Project 1-19] Could not find the file 'D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/new/decoder.v'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/APP/Xilinx/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:06 . Memory (MB): peak = 1112.031 ; gain = 0.000
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/constrs_1/new/first.xdc] -no_script -reset -force -quiet
+remove_files  -fileset constrs_1 D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/constrs_1/new/first.xdc
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1
+
+launch_runs impl_1 -jobs 8
+[Wed Jun 18 11:34:02 2025] Launched synth_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1/runme.log
+[Wed Jun 18 11:34:02 2025] Launched impl_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/impl_1/runme.log
+close [ open D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/constrs_1/new/xdc1.xdc w ]
+add_files -fileset constrs_1 D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/constrs_1/new/xdc1.xdc
+set_property strategy Flow_PerfOptimized_high [get_runs synth_1]
+set_property STEPS.SYNTH_DESIGN.ARGS.RETIMING true [get_runs synth_1]
+set_property strategy Performance_Explore [get_runs impl_1]
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1
+
+launch_runs impl_1 -jobs 8
+[Wed Jun 18 11:40:23 2025] Launched synth_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1/runme.log
+[Wed Jun 18 11:40:23 2025] Launched impl_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/impl_1/runme.log
+reset_run impl_1
+launch_runs impl_1 -jobs 8
+[Wed Jun 18 11:42:05 2025] Launched impl_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.045 . Memory (MB): peak = 2912.449 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 217 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.206 . Memory (MB): peak = 3608.074 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.206 . Memory (MB): peak = 3608.074 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3608.074 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 114 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 64 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 18 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 32 instances
+
+open_run: Time (s): cpu = 00:00:21 ; elapsed = 00:00:15 . Memory (MB): peak = 3747.363 ; gain = 985.957
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+report_utilization -name utilization_1
+set_property -dict [list CONFIG.PRIM_IN_FREQ {100} CONFIG.CLKIN1_JITTER_PS {100.0} CONFIG.MMCM_DIVCLK_DIVIDE {5} CONFIG.MMCM_CLKFBOUT_MULT_F {49.500} CONFIG.MMCM_CLKIN1_PERIOD {10.000} CONFIG.MMCM_CLKIN2_PERIOD {10.000} CONFIG.MMCM_CLKOUT0_DIVIDE_F {9.000} CONFIG.CLKOUT1_JITTER {240.457} CONFIG.CLKOUT1_PHASE_ERROR {296.868}] [get_ips clk_wiz_0]
+generate_target all [get_files  D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+reset_run clk_wiz_0_synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/clk_wiz_0_synth_1
+
+launch_runs clk_wiz_0_synth_1 -jobs 8
+[Wed Jun 18 12:10:40 2025] Launched clk_wiz_0_synth_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {112.000} CONFIG.MMCM_CLKFBOUT_MULT_F {49.000} CONFIG.MMCM_CLKOUT0_DIVIDE_F {8.750} CONFIG.CLKOUT1_JITTER {243.623} CONFIG.CLKOUT1_PHASE_ERROR {301.056}] [get_ips clk_wiz_0]
+generate_target all [get_files  D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+reset_run clk_wiz_0_synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/clk_wiz_0_synth_1
+
+launch_runs clk_wiz_0_synth_1 -jobs 8
+[Wed Jun 18 12:59:11 2025] Launched clk_wiz_0_synth_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1
+
+launch_runs impl_1 -jobs 8
+[Wed Jun 18 13:00:22 2025] Launched synth_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1/runme.log
+[Wed Jun 18 13:00:22 2025] Launched impl_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.047 . Memory (MB): peak = 3815.977 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 217 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.236 . Memory (MB): peak = 3815.977 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.237 . Memory (MB): peak = 3815.977 ; gain = 0.000
+refresh_design: Time (s): cpu = 00:00:12 ; elapsed = 00:00:07 . Memory (MB): peak = 3815.977 ; gain = 27.195
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+report_utilization -name utilization_1
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {120.000} CONFIG.MMCM_CLKFBOUT_MULT_F {50.250} CONFIG.MMCM_CLKOUT0_DIVIDE_F {8.375} CONFIG.CLKOUT1_JITTER {234.636} CONFIG.CLKOUT1_PHASE_ERROR {298.923}] [get_ips clk_wiz_0]
+generate_target all [get_files  D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+reset_run clk_wiz_0_synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/clk_wiz_0_synth_1
+
+launch_runs clk_wiz_0_synth_1 -jobs 8
+[Wed Jun 18 13:04:30 2025] Launched clk_wiz_0_synth_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1
+
+launch_runs impl_1 -jobs 8
+[Wed Jun 18 13:05:05 2025] Launched synth_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1/runme.log
+[Wed Jun 18 13:05:05 2025] Launched impl_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.048 . Memory (MB): peak = 3858.484 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 217 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.215 . Memory (MB): peak = 3858.484 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.216 . Memory (MB): peak = 3858.484 ; gain = 0.000
+refresh_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:06 . Memory (MB): peak = 3858.918 ; gain = 34.070
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+report_utilization -name utilization_1
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {110.000} CONFIG.MMCM_CLKFBOUT_MULT_F {49.500} CONFIG.MMCM_CLKOUT0_DIVIDE_F {9.000} CONFIG.CLKOUT1_JITTER {240.457} CONFIG.CLKOUT1_PHASE_ERROR {296.868}] [get_ips clk_wiz_0]
+generate_target all [get_files  D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP clk_wiz_0, cache-ID = 8bd33c0627ada3d1; cache size = 10.877 MB.
+catch { [ delete_ip_run [get_ips -all clk_wiz_0] ] }
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/clk_wiz_0_synth_1
+
+INFO: [Project 1-386] Moving file 'D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' from fileset 'clk_wiz_0' to fileset 'sources_1'.
+export_ip_user_files -of_objects [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [Vivado 12-3453] The given sub-design is up-to-date, no action was taken.  If a run is still desired, use the '-force' option for the file:'D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci'
+export_simulation -of_objects [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+update_compile_order -fileset sources_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1
+
+launch_runs impl_1 -jobs 8
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 13:11:12 2025] Launched synth_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1/runme.log
+[Wed Jun 18 13:11:12 2025] Launched impl_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/new/condlogic.v] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/new/decoder.v] -no_script -reset -force -quiet
+remove_files  {D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/new/condlogic.v D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/new/decoder.v}
+export_ip_user_files -of_objects  [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/c_addsub_0/c_addsub_0.xci] -no_script -reset -force -quiet
+remove_files  -fileset c_addsub_0 D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/c_addsub_0/c_addsub_0.xci
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/c_addsub_0_synth_1
+
+INFO: [Project 1-386] Moving file 'D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/c_addsub_0/c_addsub_0.xci' from fileset 'c_addsub_0' to fileset 'sources_1'.
+remove_files  D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/c_addsub_0/c_addsub_0.xci
+WARNING: [Vivado 12-818] No files matched 'D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/c_addsub_0/c_addsub_0.xci'
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 3903.258 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 217 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.207 . Memory (MB): peak = 3903.258 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.208 . Memory (MB): peak = 3903.258 ; gain = 0.000
+refresh_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:06 . Memory (MB): peak = 3903.258 ; gain = 9.879
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35tcpg236-1
+INFO: [Project 1-454] Reading design checkpoint 'd:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.dcp' for cell 'clk_source'
+INFO: [Project 1-454] Reading design checkpoint 'd:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_0.dcp' for cell 'MCU/ila'
+INFO: [Project 1-454] Reading design checkpoint 'd:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/dist_mem_gen_1/dist_mem_gen_1.dcp' for cell 'MCU/rom_inst'
+INFO: [Project 1-454] Reading design checkpoint 'd:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/mult_gen_0/mult_gen_0.dcp' for cell 'MCU/arm/dp/alu/mult_inst'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 3919.418 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 199 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Chipscope 16-324] Core: MCU/ila UUID: a77d916e-e9f2-57a8-a0f9-9cdc4926468e 
+Parsing XDC File [d:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'clk_source/inst'
+Finished Parsing XDC File [d:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'clk_source/inst'
+Parsing XDC File [d:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'clk_source/inst'
+INFO: [Timing 38-35] Done setting XDC timing constraints. [d:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:57]
+INFO: [Timing 38-2] Deriving generated clocks [d:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:57]
+Finished Parsing XDC File [d:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'clk_source/inst'
+Parsing XDC File [d:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'MCU/ila/inst'
+Finished Parsing XDC File [d:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'MCU/ila/inst'
+Parsing XDC File [d:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila.xdc] for cell 'MCU/ila/inst'
+Finished Parsing XDC File [d:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila.xdc] for cell 'MCU/ila/inst'
+Parsing XDC File [D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/constrs_1/new/xdc1.xdc]
+Finished Parsing XDC File [D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/constrs_1/new/xdc1.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 4107.684 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 108 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 64 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 12 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 32 instances
+
+report_utilization -name utilization_1
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {112.000} CONFIG.MMCM_CLKFBOUT_MULT_F {49.000} CONFIG.MMCM_CLKOUT0_DIVIDE_F {8.750} CONFIG.CLKOUT1_JITTER {243.623} CONFIG.CLKOUT1_PHASE_ERROR {301.056}] [get_ips clk_wiz_0]
+generate_target all [get_files  D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP clk_wiz_0, cache-ID = b08d64a72076534f; cache size = 10.877 MB.
+export_ip_user_files -of_objects [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [Vivado 12-3453] The given sub-design is up-to-date, no action was taken.  If a run is still desired, use the '-force' option for the file:'D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci'
+export_simulation -of_objects [get_files D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.srcs\sources_1\new\MCU.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.srcs\sources_1\new\arm.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.srcs\sources_1\new\dmem.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.srcs\sources_1\new\ALU.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.srcs\sources_1\new\datapath.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.srcs\sources_1\new\MCU.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.srcs\sources_1\new\arm.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.srcs\sources_1\new\dmem.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.srcs\sources_1\new\ALU.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\APP\Xilinx\RTL\11_key_led\prj\ARMV2\ARMV2.srcs\sources_1\new\datapath.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1
+
+launch_runs impl_1 -jobs 8
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Wed Jun 18 13:16:24 2025] Launched synth_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/synth_1/runme.log
+[Wed Jun 18 13:16:24 2025] Launched impl_1...
+Run output will be captured here: D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2/ARMV2.runs/impl_1/runme.log
+current_design impl_1
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.049 . Memory (MB): peak = 4126.781 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 217 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.217 . Memory (MB): peak = 4126.781 ; gain = 0.000
+Restored from archive | CPU: 1.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.218 . Memory (MB): peak = 4126.781 ; gain = 0.000
+refresh_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:06 . Memory (MB): peak = 4126.781 ; gain = 10.602
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+report_utilization -name utilization_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Jun 18 13:19:02 2025...

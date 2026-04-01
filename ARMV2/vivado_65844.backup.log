@@ -1,0 +1,968 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Jun 18 13:35:41 2025
+# Process ID: 65844
+# Current directory: C:/verilogloglog/ARMV2.1/ARMV2
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent20332 C:\verilogloglog\ARMV2.1\ARMV2\ARMV2.xpr
+# Log file: C:/verilogloglog/ARMV2.1/ARMV2/vivado.log
+# Journal file: C:/verilogloglog/ARMV2.1/ARMV2\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.xpr
+INFO: [Project 1-313] Project file moved from 'D:/APP/Xilinx/RTL/11_key_led/prj/ARMV2' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/vvvivado_2022/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:18 ; elapsed = 00:00:09 . Memory (MB): peak = 1112.855 ; gain = 0.000
+update_compile_order -fileset sources_1
+reset_run dist_mem_gen_1_synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP clk_wiz_0, cache-ID = b08d64a72076534f; cache size = 10.877 MB.
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'dist_mem_gen_1'...
+[Wed Jun 18 13:40:13 2025] Launched dist_mem_gen_1_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/dist_mem_gen_1_synth_1/runme.log
+[Wed Jun 18 13:40:13 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+create_ip -name dist_mem_gen -vendor xilinx.com -library ip -version 8.0 -module_name test_ROM
+set_property -dict [list CONFIG.depth {256} CONFIG.Component_Name {test_ROM} CONFIG.memory_type {rom}] [get_ips test_ROM]
+WARNING: [Vivado 12-3523] Attempt to change 'Component_Name' from 'test_ROM' to 'test_ROM' is not allowed and is ignored.
+generate_target {instantiation_template} [get_files c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/test_ROM/test_ROM.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'test_ROM'...
+generate_target all [get_files  c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/test_ROM/test_ROM.xci]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'test_ROM'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'test_ROM'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'test_ROM'...
+catch { config_ip_cache -export [get_ips -all test_ROM] }
+export_ip_user_files -of_objects [get_files c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/test_ROM/test_ROM.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/test_ROM/test_ROM.xci]
+launch_runs test_ROM_synth_1 -jobs 12
+[Wed Jun 18 13:41:05 2025] Launched test_ROM_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/test_ROM_synth_1/runme.log
+export_simulation -of_objects [get_files c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/test_ROM/test_ROM.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+set_property -dict [list CONFIG.coefficient_file {C:/veriloglog/data2025/FFT_input.coe}] [get_ips test_ROM]
+INFO: [IP_Flow 19-3484] Absolute path of file 'c:/veriloglog/data2025/FFT_input.coe' provided. It will be converted relative to IP Instance files '../../../../../../../veriloglog/data2025/FFT_input.coe'
+generate_target all [get_files  c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/test_ROM/test_ROM.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'test_ROM'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'test_ROM'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'test_ROM'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'test_ROM'...
+catch { config_ip_cache -export [get_ips -all test_ROM] }
+export_ip_user_files -of_objects [get_files c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/test_ROM/test_ROM.xci] -no_script -sync -force -quiet
+reset_run test_ROM_synth_1
+launch_runs test_ROM_synth_1 -jobs 12
+[Wed Jun 18 13:41:45 2025] Launched test_ROM_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/test_ROM_synth_1/runme.log
+export_simulation -of_objects [get_files c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/test_ROM/test_ROM.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_ip_user_files -of_objects  [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/dist_mem_gen_1/dist_mem_gen_1.xci] -no_script -reset -force -quiet
+remove_files  -fileset dist_mem_gen_1 C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/dist_mem_gen_1/dist_mem_gen_1.xci
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/dist_mem_gen_1_synth_1
+
+INFO: [Project 1-386] Moving file 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/dist_mem_gen_1/dist_mem_gen_1.xci' from fileset 'dist_mem_gen_1' to fileset 'sources_1'.
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 13:42:10 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+create_ip -name dist_mem_gen -vendor xilinx.com -library ip -version 8.0 -module_name verify_RAM
+set_property -dict [list CONFIG.depth {256} CONFIG.Component_Name {verify_RAM} CONFIG.memory_type {simple_dual_port_ram}] [get_ips verify_RAM]
+WARNING: [Vivado 12-3523] Attempt to change 'Component_Name' from 'verify_RAM' to 'verify_RAM' is not allowed and is ignored.
+generate_target {instantiation_template} [get_files c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/verify_RAM/verify_RAM.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'verify_RAM'...
+generate_target all [get_files  c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/verify_RAM/verify_RAM.xci]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'verify_RAM'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'verify_RAM'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'verify_RAM'...
+catch { config_ip_cache -export [get_ips -all verify_RAM] }
+export_ip_user_files -of_objects [get_files c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/verify_RAM/verify_RAM.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/verify_RAM/verify_RAM.xci]
+launch_runs verify_RAM_synth_1 -jobs 12
+[Wed Jun 18 13:42:35 2025] Launched verify_RAM_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/verify_RAM_synth_1/runme.log
+export_simulation -of_objects [get_files c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/verify_RAM/verify_RAM.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 13:44:07 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+set_property -dict [list CONFIG.C_DATA_DEPTH {8192}] [get_ips ila_0]
+generate_target all [get_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/ila_0/ila_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'ila_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'ila_0'...
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_0_ooc.xdc'
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'ila_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'ila_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'ila_0'...
+catch { config_ip_cache -export [get_ips -all ila_0] }
+export_ip_user_files -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/ila_0/ila_0.xci] -no_script -sync -force -quiet
+reset_run ila_0_synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/ila_0_synth_1
+
+launch_runs ila_0_synth_1 -jobs 12
+[Wed Jun 18 13:44:21 2025] Launched ila_0_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/ila_0_synth_1/runme.log
+export_simulation -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/ila_0/ila_0.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 13:44:41 2025] Launched ila_0_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/ila_0_synth_1/runme.log
+[Wed Jun 18 13:44:41 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+export_ip_user_files -of_objects  [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/ROMData.coe] -no_script -reset -force -quiet
+remove_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/ROMData.coe
+export_ip_user_files -of_objects  [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/INSTR.coe] -no_script -reset -force -quiet
+remove_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/INSTR.coe
+remove_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/ROMData.coe
+WARNING: [Vivado 12-818] No files matched 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/ROMData.coe'
+remove_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/INSTR.coe
+WARNING: [Vivado 12-818] No files matched 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/INSTR.coe'
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/vvvivado_2022/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'testbench' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/FFT_input.coe'
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/test_ROM.mif'
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/INSTR.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj testbench_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/sim/ila_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ila_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/verify_RAM/sim/verify_RAM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module verify_RAM
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/test_ROM/sim/test_ROM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module test_ROM
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/Extend.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module extend
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/MCU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MCU
+INFO: [VRFC 10-311] analyzing module hw_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/arm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module arm
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/conditional.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conditional
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/datapath.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module datapath
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/dmem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dmem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/flop.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flop
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/imem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module imem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/mux2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux2
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/regfile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module regfile
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sim_1/new/testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+"xvhdl --incr --relax -prj testbench_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/mult_gen_0/sim/mult_gen_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mult_gen_0'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+"xelab -wto d0a0badb441842a4b0491f609182e8b6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L xbip_utils_v3_0_10 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/vvvivado_2022/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto d0a0badb441842a4b0491f609182e8b6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L xbip_utils_v3_0_10 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'probe1' [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/MCU.v:120]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package mult_gen_v12_0_16.mult_gen_v12_0_16_viv_comp
+Compiling package xbip_utils_v3_0_10.xbip_utils_v3_0_10_pkg
+Compiling package mult_gen_v12_0_16.mult_gen_v12_0_16_pkg
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_signed
+Compiling package unisim.vcomponents
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling module xil_defaultlib.dmem
+Compiling module xil_defaultlib.mux2
+Compiling module xil_defaultlib.flop(WIDTH=8)
+Compiling module xil_defaultlib.mux2(WIDTH=4)
+Compiling module xil_defaultlib.flop(WIDTH=4)
+Compiling module xil_defaultlib.extend
+Compiling module xil_defaultlib.regfile
+Compiling module xil_defaultlib.mux2(WIDTH=32)
+Compiling architecture lut2_v of entity unisim.LUT2 [\LUT2(init="1000")(0,3)\]
+Compiling architecture mult_and_v of entity unisim.MULT_AND [mult_and_default]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture xorcy_v of entity unisim.XORCY [xorcy_default]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.op_resize [\op_resize(ai_width=8,bi_width=8...]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.luts [\luts(c_xdevicefamily="artix7",c...]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.mult_gen_v12_0_16_viv [\mult_gen_v12_0_16_viv(c_verbosi...]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.mult_gen_v12_0_16 [\mult_gen_v12_0_16(c_xdevicefami...]
+Compiling architecture mult_gen_0_arch of entity xil_defaultlib.mult_gen_0 [mult_gen_0_default]
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.datapath
+Compiling module xil_defaultlib.conditional
+Compiling module xil_defaultlib.controller
+Compiling module xil_defaultlib.imem
+Compiling module xil_defaultlib.arm
+Compiling module dist_mem_gen_v8_0_13.dist_mem_gen_v8_0_13(C_FAMILY="a...
+Compiling module xil_defaultlib.test_ROM
+Compiling module dist_mem_gen_v8_0_13.dist_mem_gen_v8_0_13(C_FAMILY="a...
+Compiling module xil_defaultlib.verify_RAM
+Compiling module xil_defaultlib.ila_0
+Compiling module xil_defaultlib.MCU
+Compiling module xil_defaultlib.testbench
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot testbench_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "testbench_behav -key {Behavioral:sim_1:Functional:testbench} -tclbatch {testbench.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source testbench.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+WARNING: This core is supplied with a behavioral model. To model cycle-accurate behavior you must run timing simulation.
+WARNING: This core is supplied with a behavioral model. To model cycle-accurate behavior you must run timing simulation.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'testbench_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1681.367 ; gain = 55.719
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/testbench/U1/dmem/rd}} 
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/testbench/U1/dmem/wd}} 
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/testbench/U1/ila/probe0}} 
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/testbench/U1/verify_RAM/d}} 
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/testbench/U1/arm/Instr}} 
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/testbench/U1/arm/PC}} 
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/testbench/U1/test_ROM/spo}} 
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/vvvivado_2022/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'testbench' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/FFT_input.coe'
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/test_ROM.mif'
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/INSTR.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj testbench_vlog.prj"
+"xvhdl --incr --relax -prj testbench_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+"xelab -wto d0a0badb441842a4b0491f609182e8b6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L xbip_utils_v3_0_10 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/vvvivado_2022/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto d0a0badb441842a4b0491f609182e8b6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L xbip_utils_v3_0_10 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'probe1' [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/MCU.v:120]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+WARNING: This core is supplied with a behavioral model. To model cycle-accurate behavior you must run timing simulation.
+WARNING: This core is supplied with a behavioral model. To model cycle-accurate behavior you must run timing simulation.
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1681.367 ; gain = 0.000
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1
+
+launch_runs synth_1 -jobs 12
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 13:48:53 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/vvvivado_2022/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'testbench' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/FFT_input.coe'
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/test_ROM.mif'
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/INSTR.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj testbench_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/sim/ila_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ila_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/verify_RAM/sim/verify_RAM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module verify_RAM
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/test_ROM/sim/test_ROM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module test_ROM
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/Extend.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module extend
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/MCU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MCU
+INFO: [VRFC 10-311] analyzing module hw_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/arm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module arm
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/conditional.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conditional
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/datapath.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module datapath
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/dmem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dmem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/flop.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flop
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/imem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module imem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/mux2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux2
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/regfile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module regfile
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sim_1/new/testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench
+"xvhdl --incr --relax -prj testbench_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+"xelab -wto d0a0badb441842a4b0491f609182e8b6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L xbip_utils_v3_0_10 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/vvvivado_2022/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto d0a0badb441842a4b0491f609182e8b6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L xbip_utils_v3_0_10 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'probe1' [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/MCU.v:121]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package mult_gen_v12_0_16.mult_gen_v12_0_16_viv_comp
+Compiling package xbip_utils_v3_0_10.xbip_utils_v3_0_10_pkg
+Compiling package mult_gen_v12_0_16.mult_gen_v12_0_16_pkg
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_signed
+Compiling package unisim.vcomponents
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling module xil_defaultlib.dmem
+Compiling module xil_defaultlib.mux2
+Compiling module xil_defaultlib.flop(WIDTH=8)
+Compiling module xil_defaultlib.mux2(WIDTH=4)
+Compiling module xil_defaultlib.flop(WIDTH=4)
+Compiling module xil_defaultlib.extend
+Compiling module xil_defaultlib.regfile
+Compiling module xil_defaultlib.mux2(WIDTH=32)
+Compiling architecture lut2_v of entity unisim.LUT2 [\LUT2(init="1000")(0,3)\]
+Compiling architecture mult_and_v of entity unisim.MULT_AND [mult_and_default]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture xorcy_v of entity unisim.XORCY [xorcy_default]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.op_resize [\op_resize(ai_width=8,bi_width=8...]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.luts [\luts(c_xdevicefamily="artix7",c...]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.mult_gen_v12_0_16_viv [\mult_gen_v12_0_16_viv(c_verbosi...]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.mult_gen_v12_0_16 [\mult_gen_v12_0_16(c_xdevicefami...]
+Compiling architecture mult_gen_0_arch of entity xil_defaultlib.mult_gen_0 [mult_gen_0_default]
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.datapath
+Compiling module xil_defaultlib.conditional
+Compiling module xil_defaultlib.controller
+Compiling module xil_defaultlib.imem
+Compiling module xil_defaultlib.arm
+Compiling module dist_mem_gen_v8_0_13.dist_mem_gen_v8_0_13(C_FAMILY="a...
+Compiling module xil_defaultlib.test_ROM
+Compiling module dist_mem_gen_v8_0_13.dist_mem_gen_v8_0_13(C_FAMILY="a...
+Compiling module xil_defaultlib.verify_RAM
+Compiling module xil_defaultlib.ila_0
+Compiling module xil_defaultlib.MCU
+Compiling module xil_defaultlib.testbench
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot testbench_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+WARNING: This core is supplied with a behavioral model. To model cycle-accurate behavior you must run timing simulation.
+WARNING: This core is supplied with a behavioral model. To model cycle-accurate behavior you must run timing simulation.
+relaunch_sim: Time (s): cpu = 00:00:03 ; elapsed = 00:00:08 . Memory (MB): peak = 1953.914 ; gain = 0.000
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1
+
+launch_runs synth_1 -jobs 12
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 14:24:36 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/vvvivado_2022/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'testbench' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/FFT_input.coe'
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/test_ROM.mif'
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/INSTR.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj testbench_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/sim/ila_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ila_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/verify_RAM/sim/verify_RAM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module verify_RAM
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/test_ROM/sim/test_ROM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module test_ROM
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/Extend.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module extend
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/MCU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MCU
+INFO: [VRFC 10-311] analyzing module top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/arm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module arm
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/conditional.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conditional
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/datapath.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module datapath
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/dmem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dmem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/flop.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flop
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/imem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module imem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/mux2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux2
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/regfile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module regfile
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sim_1/new/testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench
+"xvhdl --incr --relax -prj testbench_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+"xelab -wto d0a0badb441842a4b0491f609182e8b6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L xbip_utils_v3_0_10 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/vvvivado_2022/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto d0a0badb441842a4b0491f609182e8b6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L xbip_utils_v3_0_10 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'probe1' [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/MCU.v:121]
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'probe2' [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/MCU.v:122]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package mult_gen_v12_0_16.mult_gen_v12_0_16_viv_comp
+Compiling package xbip_utils_v3_0_10.xbip_utils_v3_0_10_pkg
+Compiling package mult_gen_v12_0_16.mult_gen_v12_0_16_pkg
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_signed
+Compiling package unisim.vcomponents
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling module xil_defaultlib.dmem
+Compiling module xil_defaultlib.mux2
+Compiling module xil_defaultlib.flop(WIDTH=8)
+Compiling module xil_defaultlib.mux2(WIDTH=4)
+Compiling module xil_defaultlib.flop(WIDTH=4)
+Compiling module xil_defaultlib.extend
+Compiling module xil_defaultlib.regfile
+Compiling module xil_defaultlib.mux2(WIDTH=32)
+Compiling architecture lut2_v of entity unisim.LUT2 [\LUT2(init="1000")(0,3)\]
+Compiling architecture mult_and_v of entity unisim.MULT_AND [mult_and_default]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture xorcy_v of entity unisim.XORCY [xorcy_default]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.op_resize [\op_resize(ai_width=8,bi_width=8...]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.luts [\luts(c_xdevicefamily="artix7",c...]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.mult_gen_v12_0_16_viv [\mult_gen_v12_0_16_viv(c_verbosi...]
+Compiling architecture xilinx of entity mult_gen_v12_0_16.mult_gen_v12_0_16 [\mult_gen_v12_0_16(c_xdevicefami...]
+Compiling architecture mult_gen_0_arch of entity xil_defaultlib.mult_gen_0 [mult_gen_0_default]
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.datapath
+Compiling module xil_defaultlib.conditional
+Compiling module xil_defaultlib.controller
+Compiling module xil_defaultlib.imem
+Compiling module xil_defaultlib.arm
+Compiling module dist_mem_gen_v8_0_13.dist_mem_gen_v8_0_13(C_FAMILY="a...
+Compiling module xil_defaultlib.test_ROM
+Compiling module dist_mem_gen_v8_0_13.dist_mem_gen_v8_0_13(C_FAMILY="a...
+Compiling module xil_defaultlib.verify_RAM
+Compiling module xil_defaultlib.ila_0
+Compiling module xil_defaultlib.MCU
+Compiling module xil_defaultlib.testbench
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot testbench_behav
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/xsim.dir/testbench_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Wed Jun 18 14:25:22 2025...
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+WARNING: This core is supplied with a behavioral model. To model cycle-accurate behavior you must run timing simulation.
+WARNING: This core is supplied with a behavioral model. To model cycle-accurate behavior you must run timing simulation.
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 1953.914 ; gain = 0.000
+save_wave_config {C:/verilogloglog/ARMV2.1/ARMV2/testbench_behav.wcfg}
+add_files -fileset sim_1 -norecurse C:/verilogloglog/ARMV2.1/ARMV2/testbench_behav.wcfg
+set_property xsim.view C:/verilogloglog/ARMV2.1/ARMV2/testbench_behav.wcfg [get_filesets sim_1]
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35tcpg236-1
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Project 1-454] Reading design checkpoint 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.dcp' for cell 'clk_source'
+INFO: [Project 1-454] Reading design checkpoint 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_0.dcp' for cell 'MCU/ila'
+INFO: [Project 1-454] Reading design checkpoint 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/test_ROM/test_ROM.dcp' for cell 'MCU/test_ROM'
+INFO: [Project 1-454] Reading design checkpoint 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/verify_RAM/verify_RAM.dcp' for cell 'MCU/verify_RAM'
+INFO: [Project 1-454] Reading design checkpoint 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/mult_gen_0/mult_gen_0.dcp' for cell 'MCU/arm/dp/alu/mult_inst'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 1953.914 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 234 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Chipscope 16-324] Core: MCU/ila UUID: a77d916e-e9f2-57a8-a0f9-9cdc4926468e 
+Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'clk_source/inst'
+Finished Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'clk_source/inst'
+Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'clk_source/inst'
+INFO: [Timing 38-35] Done setting XDC timing constraints. [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:57]
+INFO: [Timing 38-2] Deriving generated clocks [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:57]
+Finished Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'clk_source/inst'
+Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'MCU/ila/inst'
+Finished Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'MCU/ila/inst'
+Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila.xdc] for cell 'MCU/ila/inst'
+Finished Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila.xdc] for cell 'MCU/ila/inst'
+Parsing XDC File [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/constrs_1/new/xdc1.xdc]
+Finished Parsing XDC File [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/constrs_1/new/xdc1.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2596.941 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 120 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 64 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 8 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 20 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 4 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 24 instances
+
+open_run: Time (s): cpu = 00:00:15 ; elapsed = 00:00:13 . Memory (MB): peak = 2650.668 ; gain = 696.754
+report_utilization -name utilization_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\verilogloglog\ARMV2.1\ARMV2\ARMV2.srcs\sources_1\new\regfile.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\verilogloglog\ARMV2.1\ARMV2\ARMV2.srcs\sources_1\new\dmem.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\verilogloglog\ARMV2.1\ARMV2\ARMV2.srcs\sources_1\new\MCU.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\verilogloglog\ARMV2.1\ARMV2\ARMV2.srcs\sources_1\new\regfile.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\verilogloglog\ARMV2.1\ARMV2\ARMV2.srcs\sources_1\new\dmem.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\verilogloglog\ARMV2.1\ARMV2\ARMV2.srcs\sources_1\new\MCU.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+copy_run -name synth_1_copy_1 [get_runs synth_1] 
+synth_1_copy_1
+set_property STEPS.SYNTH_DESIGN.ARGS.RETIMING false [get_runs synth_1]
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 15:10:27 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+close_design
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 15:10:40 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 12
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 15:11:13 2025] Launched impl_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/impl_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35tcpg236-1
+INFO: [Project 1-454] Reading design checkpoint 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.dcp' for cell 'clk_source'
+INFO: [Project 1-454] Reading design checkpoint 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_0.dcp' for cell 'MCU/ila'
+INFO: [Project 1-454] Reading design checkpoint 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/test_ROM/test_ROM.dcp' for cell 'MCU/test_ROM'
+INFO: [Project 1-454] Reading design checkpoint 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/verify_RAM/verify_RAM.dcp' for cell 'MCU/verify_RAM'
+INFO: [Project 1-454] Reading design checkpoint 'c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/mult_gen_0/mult_gen_0.dcp' for cell 'MCU/arm/dp/alu/mult_inst'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 2687.082 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 234 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Chipscope 16-324] Core: MCU/ila UUID: a77d916e-e9f2-57a8-a0f9-9cdc4926468e 
+Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'clk_source/inst'
+Finished Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'clk_source/inst'
+Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'clk_source/inst'
+INFO: [Timing 38-35] Done setting XDC timing constraints. [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:57]
+INFO: [Timing 38-2] Deriving generated clocks [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:57]
+Finished Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'clk_source/inst'
+Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'MCU/ila/inst'
+Finished Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'MCU/ila/inst'
+Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila.xdc] for cell 'MCU/ila/inst'
+Finished Parsing XDC File [c:/verilogloglog/ARMV2.1/ARMV2/ARMV2.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila.xdc] for cell 'MCU/ila/inst'
+Parsing XDC File [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/constrs_1/new/xdc1.xdc]
+Finished Parsing XDC File [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/constrs_1/new/xdc1.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2687.082 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 120 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 64 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 8 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 20 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 4 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 24 instances
+
+report_utilization -name utilization_1
+set_property -dict [list CONFIG.PRIM_IN_FREQ {95} CONFIG.CLKIN1_JITTER_PS {105.26} CONFIG.MMCM_CLKFBOUT_MULT_F {56.000} CONFIG.MMCM_CLKIN1_PERIOD {10.526} CONFIG.MMCM_CLKOUT0_DIVIDE_F {9.500} CONFIG.CLKOUT1_JITTER {230.608} CONFIG.CLKOUT1_PHASE_ERROR {326.908}] [get_ips clk_wiz_0]
+generate_target all [get_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+launch_runs clk_wiz_0_synth_1 -jobs 12
+[Wed Jun 18 15:14:40 2025] Launched clk_wiz_0_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1
+
+launch_runs impl_1 -jobs 12
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Wed Jun 18 15:14:49 2025] Launched clk_wiz_0_synth_1, synth_1...
+Run output will be captured here:
+clk_wiz_0_synth_1: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+synth_1: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+[Wed Jun 18 15:14:49 2025] Launched impl_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/impl_1/runme.log
+set_property -dict [list CONFIG.PRIM_IN_FREQ {93} CONFIG.CLKIN1_JITTER_PS {107.52000000000001} CONFIG.MMCM_DIVCLK_DIVIDE {3} CONFIG.MMCM_CLKFBOUT_MULT_F {28.000} CONFIG.MMCM_CLKIN1_PERIOD {10.753} CONFIG.MMCM_CLKOUT0_DIVIDE_F {7.750} CONFIG.CLKOUT1_JITTER {217.783} CONFIG.CLKOUT1_PHASE_ERROR {235.160}] [get_ips clk_wiz_0]
+generate_target all [get_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+reset_run clk_wiz_0_synth_1
+launch_runs clk_wiz_0_synth_1 -jobs 12
+[Wed Jun 18 15:17:48 2025] Launched clk_wiz_0_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1
+
+launch_runs impl_1 -jobs 12
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Wed Jun 18 15:17:59 2025] Launched clk_wiz_0_synth_1, synth_1...
+Run output will be captured here:
+clk_wiz_0_synth_1: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+synth_1: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+[Wed Jun 18 15:17:59 2025] Launched impl_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/impl_1/runme.log
+set_property -dict [list CONFIG.PRIM_IN_FREQ {100} CONFIG.CLKIN1_JITTER_PS {100.0} CONFIG.MMCM_DIVCLK_DIVIDE {5} CONFIG.MMCM_CLKFBOUT_MULT_F {49.000} CONFIG.MMCM_CLKIN1_PERIOD {10.000} CONFIG.MMCM_CLKOUT0_DIVIDE_F {8.750} CONFIG.CLKOUT1_JITTER {243.623} CONFIG.CLKOUT1_PHASE_ERROR {301.056}] [get_ips clk_wiz_0]
+generate_target all [get_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP clk_wiz_0, cache-ID = b08d64a72076534f; cache size = 19.713 MB.
+catch { [ delete_ip_run [get_ips -all clk_wiz_0] ] }
+INFO: [Project 1-386] Moving file 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' from fileset 'clk_wiz_0' to fileset 'sources_1'.
+export_ip_user_files -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [Vivado 12-3453] The given sub-design is up-to-date, no action was taken.  If a run is still desired, use the '-force' option for the file:'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci'
+export_simulation -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+update_compile_order -fileset sources_1
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {110.000} CONFIG.MMCM_CLKFBOUT_MULT_F {49.500} CONFIG.MMCM_CLKOUT0_DIVIDE_F {9.000} CONFIG.CLKOUT1_JITTER {240.457} CONFIG.CLKOUT1_PHASE_ERROR {296.868}] [get_ips clk_wiz_0]
+generate_target all [get_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP clk_wiz_0, cache-ID = 8bd33c0627ada3d1; cache size = 19.713 MB.
+ERROR: [Vivado 12-106] *** Exception: java.lang.NullPointerException (See C:/verilogloglog/ARMV2.1/ARMV2/vivado_pid65844.debug)
+export_ip_user_files -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [Vivado 12-3453] The given sub-design is up-to-date, no action was taken.  If a run is still desired, use the '-force' option for the file:'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci'
+export_simulation -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+close_design
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 15:23:44 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 12
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' is already up-to-date
+[Wed Jun 18 15:24:43 2025] Launched impl_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/impl_1/runme.log
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {108.000} CONFIG.MMCM_DIVCLK_DIVIDE {1} CONFIG.MMCM_CLKFBOUT_MULT_F {10.125} CONFIG.MMCM_CLKOUT0_DIVIDE_F {9.375} CONFIG.CLKOUT1_JITTER {127.691} CONFIG.CLKOUT1_PHASE_ERROR {97.646}] [get_ips clk_wiz_0]
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {106.000} CONFIG.MMCM_DIVCLK_DIVIDE {2} CONFIG.MMCM_CLKFBOUT_MULT_F {19.875} CONFIG.CLKOUT1_JITTER {154.149} CONFIG.CLKOUT1_PHASE_ERROR {157.402}] [get_ips clk_wiz_0]
+generate_target all [get_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+launch_runs clk_wiz_0_synth_1 -jobs 12
+[Wed Jun 18 15:27:14 2025] Launched clk_wiz_0_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1
+
+launch_runs synth_1 -jobs 12
+[Wed Jun 18 15:27:23 2025] Launched clk_wiz_0_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+[Wed Jun 18 15:27:23 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 12
+[Wed Jun 18 15:28:37 2025] Launched impl_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/impl_1/runme.log
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {113.000} CONFIG.MMCM_DIVCLK_DIVIDE {4} CONFIG.MMCM_CLKFBOUT_MULT_F {42.375} CONFIG.CLKOUT1_JITTER {199.950} CONFIG.CLKOUT1_PHASE_ERROR {230.641}] [get_ips clk_wiz_0]
+generate_target all [get_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+reset_run clk_wiz_0_synth_1
+launch_runs clk_wiz_0_synth_1 -jobs 12
+[Wed Jun 18 15:32:23 2025] Launched clk_wiz_0_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1
+
+launch_runs impl_1 -jobs 12
+[Wed Jun 18 15:32:49 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+[Wed Jun 18 15:32:49 2025] Launched impl_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/impl_1/runme.log
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {111.000} CONFIG.MMCM_CLKFBOUT_MULT_F {41.625} CONFIG.CLKOUT1_JITTER {203.848} CONFIG.CLKOUT1_PHASE_ERROR {231.211}] [get_ips clk_wiz_0]
+generate_target all [get_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+reset_run clk_wiz_0_synth_1
+launch_runs clk_wiz_0_synth_1 -jobs 12
+[Wed Jun 18 15:35:34 2025] Launched clk_wiz_0_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {109.000} CONFIG.MMCM_CLKFBOUT_MULT_F {40.875} CONFIG.CLKOUT1_JITTER {206.945} CONFIG.CLKOUT1_PHASE_ERROR {231.339}] [get_ips clk_wiz_0]
+generate_target all [get_files  C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+reset_run clk_wiz_0_synth_1
+launch_runs clk_wiz_0_synth_1 -jobs 12
+[Wed Jun 18 15:36:09 2025] Launched clk_wiz_0_synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/sim_scripts -ip_user_files_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files -ipstatic_source_dir C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/modelsim} {questa=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/questa} {riviera=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/riviera} {activehdl=C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+[Wed Jun 18 15:36:48 2025] Launched synth_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/synth_1/runme.log
+[Wed Jun 18 15:36:48 2025] Launched impl_1...
+Run output will be captured here: C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.runs/impl_1/runme.log
+open_run impl_1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.038 . Memory (MB): peak = 2697.879 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 228 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.204 . Memory (MB): peak = 2770.879 ; gain = 0.000
+Restored from archive | CPU: 1.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.205 . Memory (MB): peak = 2770.879 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2770.879 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 102 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 64 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 14 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 24 instances
+
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+report_utilization -name utilization_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/vvvivado_2022/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'testbench' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/FFT_input.coe'
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/test_ROM.mif'
+INFO: [SIM-utils-43] Exported 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim/INSTR.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj testbench_vlog.prj"
+"xvhdl --incr --relax -prj testbench_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+"xelab -wto d0a0badb441842a4b0491f609182e8b6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L xbip_utils_v3_0_10 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/vvvivado_2022/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto d0a0badb441842a4b0491f609182e8b6 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L xbip_utils_v3_0_10 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'probe1' [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/MCU.v:121]
+WARNING: [VRFC 10-3091] actual bit length 16 differs from formal bit length 32 for port 'probe2' [C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.srcs/sources_1/new/MCU.v:122]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/verilogloglog/ARMV2.1/ARMV2/ARMV2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "testbench_behav -key {Behavioral:sim_1:Functional:testbench} -tclbatch {testbench.tcl} -view {C:/verilogloglog/ARMV2.1/ARMV2/testbench_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+open_wave_config C:/verilogloglog/ARMV2.1/ARMV2/testbench_behav.wcfg
+source testbench.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+WARNING: This core is supplied with a behavioral model. To model cycle-accurate behavior you must run timing simulation.
+WARNING: This core is supplied with a behavioral model. To model cycle-accurate behavior you must run timing simulation.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'testbench_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:09 . Memory (MB): peak = 3097.570 ; gain = 17.566
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Jun 18 15:48:27 2025...

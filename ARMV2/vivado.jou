@@ -1,0 +1,18 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Jun 18 15:55:38 2025
+# Process ID: 16376
+# Current directory: C:/verilogloglog/ARMV2.1_6_18/ARMV2
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent75512 C:\verilogloglog\ARMV2.1_6_18\ARMV2\ARMV2.xpr
+# Log file: C:/verilogloglog/ARMV2.1_6_18/ARMV2/vivado.log
+# Journal file: C:/verilogloglog/ARMV2.1_6_18/ARMV2\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/verilogloglog/ARMV2.1_6_18/ARMV2/ARMV2.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config C:/verilogloglog/ARMV2.1_6_18/ARMV2/testbench_behav.wcfg
+source testbench.tcl
+close_sim
